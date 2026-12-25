@@ -1,0 +1,10 @@
+{
+  "top_testbench": null,
+  "work_library": "work",
+  "files": [
+    "main.vhd"
+  ],
+  "file_libraries": {
+    "main.vhd": "work"
+  }
+}

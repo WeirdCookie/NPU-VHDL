@@ -1,0 +1,4 @@
+v 4
+file / "/home/ole/Schreibtisch/NPU-VHDL/main.vhd" "97baf7467bd46235ec8c6a6fa48b5df119f82231" "20261225012757.481":
+  entity npu_pe at 1( 0) + 0 on 13;
+  architecture rtl of npu_pe at 20( 415) + 0 on 14;
