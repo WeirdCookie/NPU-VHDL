@@ -1,4 +1,7 @@
 v 4
-file / "/home/ole/Schreibtisch/NPU-VHDL/main.vhd" "97baf7467bd46235ec8c6a6fa48b5df119f82231" "20261225012757.481":
-  entity npu_pe at 1( 0) + 0 on 13;
-  architecture rtl of npu_pe at 20( 415) + 0 on 14;
+file / "/home/ole/Schreibtisch/NPU-VHDL/tb_npu_pe.vhd" "00b365e1a4efc84a847abd3bf491c2c3ebfec575" "20261225014522.462":
+  entity tb_npu_pe at 1( 0) + 0 on 101;
+  architecture behavior of tb_npu_pe at 8( 113) + 0 on 102;
+file / "/home/ole/Schreibtisch/NPU-VHDL/main.vhd" "97baf7467bd46235ec8c6a6fa48b5df119f82231" "20261225014522.409":
+  entity npu_pe at 1( 0) + 0 on 99;
+  architecture rtl of npu_pe at 20( 415) + 0 on 100;
